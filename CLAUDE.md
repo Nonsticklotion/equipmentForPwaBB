@@ -58,8 +58,8 @@ supabase/*.sql        # migration เรียงลำดับ (ดูด้�
 | `photos.sql` | ตารางรูป + storage bucket | ✅ รันแล้ว |
 | `v2.sql` | maintenance_logs, identity by default, reset_sequences | ✅ รันแล้ว |
 | `v3.sql` | editor รายสถานี, station_members, display_name, audit_log | ✅ รันแล้ว |
-| `v4.sql` | หมวด ประตูน้ำไฟฟ้า + มอเตอร์กวนน้ำ | ⏳ ยังไม่ได้รัน |
-| `v5.sql` | หมวด มอเตอร์ขับโซ่ (โซ่กวาดตะกอน/ตะแกรง) | ⏳ ยังไม่ได้รัน |
+| `v4.sql` | หมวด ประตูน้ำไฟฟ้า + มอเตอร์กวนน้ำ | ✅ รันแล้ว |
+| `v5.sql` | หมวด มอเตอร์ขับโซ่ (โซ่กวาดตะกอน/ตะแกรง) | ✅ รันแล้ว |
 
 กติกา: เปลี่ยนฐานข้อมูลทุกครั้ง = ไฟล์ `vN.sql` ใหม่ ห้ามแก้ไฟล์ที่รันไปแล้ว เขียนให้รันซ้ำได้ (`if not exists`, `on conflict do nothing`, `drop policy if exists`)
 เช็กสถานะได้ด้วย `to_regclass('public.<table>')` หรือ select จาก `categories`
