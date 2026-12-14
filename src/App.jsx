@@ -7,6 +7,7 @@ import Equipment from './pages/Equipment'
 import Search from './pages/Search'
 import Report from './pages/Report'
 import Labels from './pages/Labels'
+import Changelog from './pages/Changelog'
 import Backup from './pages/admin/Backup'
 import Users from './pages/admin/Users'
 import Audit from './pages/admin/Audit'
@@ -50,6 +51,7 @@ export default function App() {
         <Route path="/search" element={<Search />} />
         <Route path="/report" element={<Report />} />
         <Route path="/labels" element={<Labels />} />
+        <Route path="/changelog" element={<Changelog />} />
         <Route path="/admin/backup" element={<AdminOnly><Backup /></AdminOnly>} />
         <Route path="/login" element={<Login />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />

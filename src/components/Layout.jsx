@@ -58,6 +58,7 @@ export default function Layout() {
       {isAdmin && <NavLink to="/admin/users">👥 ผู้ใช้ / สิทธิ์</NavLink>}
       {canManage && <NavLink to="/admin/audit">📜 ประวัติการแก้ไข</NavLink>}
       {isAdmin && <NavLink to="/admin/backup">💾 Backup</NavLink>}
+      <NavLink to="/changelog">📝 มีอะไรใหม่</NavLink>
       {user && <NavLink to="/account">👤 บัญชีของฉัน</NavLink>}
       {user && <NavLink to="/reset-password">🔑 เปลี่ยนรหัสผ่าน</NavLink>}
       {canInstall && <button className="link" onClick={install}>📲 ติดตั้งเป็นแอป</button>}
@@ -77,6 +78,7 @@ export default function Layout() {
         </form>
         <nav className="topnav">
           {who}
+          <NavLink to="/changelog">มีอะไรใหม่</NavLink>
           {canManage && <NavLink to="/admin">จัดการข้อมูล</NavLink>}
           {user && <NavLink to="/account">บัญชีของฉัน</NavLink>}
           {user

@@ -286,3 +286,13 @@ tr.clickable { cursor: pointer; }
 .dash-list li { padding: .4rem 0; border-bottom: 1px solid #eef1f4; display: flex; gap: .4rem; align-items: baseline; flex-wrap: wrap; }
 .dash-list li:last-child { border-bottom: 0; }
 .dash-list .badge, .dash-list .kind { margin-left: auto; }
+
+/* หน้า มีอะไรใหม่ (changelog) */
+.changelog { display: grid; gap: 1.2rem; max-width: 820px; }
+.cl-day { display: grid; gap: .6rem; }
+.cl-date { font-size: 1rem; color: var(--brand); margin: 0; padding-bottom: .3rem; border-bottom: 1px solid var(--line); }
+.cl-items { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; gap: .35rem; }
+.cl-items .badge { min-width: 4.5em; text-align: center; display: inline-block; }
+.pager { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; margin-top: .5rem; }
+.pager .btn { min-width: 2.4em; text-align: center; padding: .35rem .7rem; }
+.pager .disabled { opacity: .4; pointer-events: none; }
